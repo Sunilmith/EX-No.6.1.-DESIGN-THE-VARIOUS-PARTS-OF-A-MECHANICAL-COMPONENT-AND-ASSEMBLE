@@ -28,16 +28,31 @@ Select the objects to modify then specify the distance or angle. Use set pivot t
 ### STEP 1: 
  Identifying the given model.
 
+ <img width="308" height="308" alt="Screenshot 2026-11-29 at 3 32 52 PM" src="https://github.com/user-attachments/assets/7d5950fe-0ac4-4636-9803-dcfc5e6dc37d" />
+
+
 ### STEP 2: Importing the components.
 Firstly, we import all the necessary parts into the assembly project. Here, we use Finger, gear linkage, Secondary Linkage, Base. For, Importing the components into the project, we use the insert derive option in the Insert>Insert Derive.
 
+<img width="385" height="153" alt="Screenshot 2026-11-29 at 3 33 10 PM" src="https://github.com/user-attachments/assets/08bf736d-e8b6-4cb2-b2ef-63a7fcb9da0a" />
+
+
 ### STEP 3: 
 We place the base model onto the X-Y plane.
+
+
+<img width="396" height="272" alt="Screenshot 2026-11-29 at 3 33 28 PM" src="https://github.com/user-attachments/assets/4f1c770f-df12-4980-89c5-2abd59d248e8" />
+
+
 
 ### STEP 4: Aligning the components
 Then we align the imported, Gear linkage model, in its respective slot of the base.
 For aligning the component onto the base, we use the align option, available in Modify>Align.
 For aligning the component onto the base, we first select the “from” coordinates then we select the “To” coordinates in the given base model. At first, the model might not align properly, so, we use the flip option to bring the component to the desired position.
+
+
+<img width="292" height="355" alt="Screenshot 2026-11-29 at 3 33 56 PM" src="https://github.com/user-attachments/assets/2a546731-3202-4cba-a3ab-3b5f145ea524" />
+
 
 ### STEP 5: 
 We follow the same steps for aligning the components onto their respective      slots on the base component.
@@ -47,22 +62,12 @@ If the components do not fit properly into the slots, it can be moved into the s
 
 ## INPUT: 
 
-#### LINKAGE
-![image](https://user-images.githubusercontent.com/113594316/199413513-8fa5b9db-0546-49d0-ad4c-230b22984d3c.png)
-
-#### BASE PLATE  
-![image](https://user-images.githubusercontent.com/113594316/199413545-3b2fd515-6e27-4d28-9da3-c9ce20cb2a42.png)
-
-#### GEAR LINKAGE
-![image](https://user-images.githubusercontent.com/113594316/199413566-05708531-fc78-44c9-ab98-4f8a9066d318.png)
-
-#### FINGER
-![image](https://user-images.githubusercontent.com/113594316/199413594-5de9578e-5800-4e69-8c76-6a5749e31805.png)
-
-#### ASSEMBLED VIEW
-![image](https://user-images.githubusercontent.com/113594316/199413636-df0a61ce-964f-490d-9a16-e5986ebbf403.png)
+<img width="387" height="252" alt="Screenshot 2026-11-29 at 3 34 36 PM" src="https://github.com/user-attachments/assets/5e1a09f8-6981-42ea-ac23-3ebac07a887c" />
 
 ## OUTPUT:
+
+<img width="379" height="273" alt="Screenshot 2026-11-29 at 3 35 26 PM" src="https://github.com/user-attachments/assets/6d54db05-41f2-46f1-823e-8ecc177a0b4e" />
+
 
 ## RESULT:
 Thus, a design of various parts of a mechanical component and assemble it using a bottom-up approach in orthographic view has been done
